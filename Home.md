@@ -67,7 +67,7 @@ Considering Vegan restaurants trend cheaper, this was an interesting result.
 
 ## These results were interesting and we decided to explore a few of the same plots for individual cities. 
 
-[We have created several here.](https://github.com/lewi0332/flatiron_mod_1_project/wiki/Normal-Distributions-by-City)
+[NORMAL DISTRIBUTIONS BY CITY](https://github.com/lewi0332/flatiron_mod_1_project/wiki/Normal-Distributions-by-City)
 
 # Results
 
