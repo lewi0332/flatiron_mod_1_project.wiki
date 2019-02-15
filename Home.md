@@ -74,6 +74,34 @@ This helps us see the counts and spread of our distribution.
 
 [NORMAL DISTRIBUTIONS BY CITY](https://github.com/lewi0332/flatiron_mod_1_project/wiki/Normal-Distributions-by-City)
 
+## Testing Our Comparisons
+
+We tested our two sample means with a Z-test score to gauge our confidence in each sample against the populations
+
+# The Z score for the means of the entire population is (14.795, 0.0)
+
+* The Z score for portland is  (8.418, 0.0)
+
+* The Z score for los angeles is  (12.115, 0.0)
+
+* The Z score for new york is  (3.962, 0.0)
+
+* The Z score for boston is  (3.982, 0.0)
+
+* The Z score for chicago is  (3.076, 0.002)
+
+* The Z score for austin is  (6.302, 0.0)
+
+* The Z score for miami is  (5.221, 0.0)
+
+* The Z score for tulsa is  (6.493, 0.0)
+
+* The Z score for minneapolis is  (3.122, 0.002)
+
+* The Z score for san diego is  (5.097, 0.0)
+
+* The Z score for san francisco is  (3.007, 0.003)
+
 # Results
 
 This project allowed us to practice and learn several skills in data analysis. Pulling and cleaning the data was certainly a challenge. We had some indication of the questions we wanted to ask before preparing the data. While this may have restricted our later exploration, we certainly still allowed the data to show us it's story rather than directly answer our hypothesis. Proving that quick exploration is very valuable before continuing analysis or building more complicated tools. 
