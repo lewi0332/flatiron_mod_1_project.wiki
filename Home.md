@@ -74,11 +74,11 @@ This helps us see the counts and spread of our distribution.
 
 [NORMAL DISTRIBUTIONS BY CITY](https://github.com/lewi0332/flatiron_mod_1_project/wiki/Normal-Distributions-by-City)
 
-## Testing Our Comparisons
+# Testing Our Comparisons
 
 We tested our two sample means with a Z-test score to gauge our confidence in each sample against the populations
 
-# The Z score for the means of the entire population is (14.795, 0.0)
+### The Z score for the means of the entire population is (14.795, 0.0)
 
 * The Z score for portland is  (8.418, 0.0)
 
