@@ -35,8 +35,7 @@ We first built a request function. The restrictions on the Yelp API will limit o
                       }      
     response = requests.get(url, headers=headers, params=url_params)
     results = response.json()['total']
-    
-    
+
     temp_list= []
     rng = math.ceil(results/50)
     print(rng)
