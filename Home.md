@@ -47,7 +47,7 @@ Next we looked at the totals by each city. We expected to see more steak restaur
 
 ### By City, but normalized
 
-Our plot showed expected variance in the counts based on the size of our cities. We decided to look at these counts as the pertain to the population. This created a surprising view, with cities like Tulsa creating a significant change in their available Vegan restaurants
+Our plot showed expected variance in the counts based on the size of our cities. We decided to look at these counts as the pertain to the population. This created a surprising view, with cities like Austin creating a significant change in their available Vegan restaurants
 
 ![Restaurant counts by city per capita](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/city_capita.png?raw=true)
 
