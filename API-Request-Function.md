@@ -1,6 +1,6 @@
-### The Function to pull from the API
+## The Function to pull from the API
 
-
+We created a single function to collect the total number of entries for a given city and category. This required determining the total before setting the number of loops to run.  Yelp API restricts the results to a maximum of 50. Thus in many cases the function needed to collect more than one pull. 
 
 
 
@@ -60,17 +60,20 @@ def yelp_pull(cat, lat, lon):
 ```
 
 
-### Pulling data for each city and food type:
+## Pulling data for each city and food type with the above function:
 
 Create a list of each city and the coordinates of it's center (as determined by yelp).
 
 We used the above function and our new city location list to build a pandas DataFrame for each city and type. We then concatenated this data frame to a master list. 
 
+
+example:
 ```
 sf_stk_list = yelp_pull('steak', start_point['san francisco'][0], start_point['san francisco'][1])
 ```
 
-# Cleaning the Data
+
+## Cleaning the Data
 
 Step 1: Start a master DataFrame to hold all the results:
 ```
@@ -124,13 +127,13 @@ Step 10: Concat this clean DataFrame to the master DataFrame.
 master_df = pd.concat([master_df, chi_df])
 ```
 
-   ### Combine all 8 steps into one function to clean all 22 lists:
+## Combine all 8 steps into one function to clean all 22 lists:
 
 ```
 yelp_master_data = yelp_clean(yelp_list, type_list, city_list)
 ```
 
-### Save the Master DataFrame to a csv: 
+## Save the Master DataFrame to a csv: 
 ```
 yelp_master_data.to_csv('yelp_master_data.csv')
 ```
