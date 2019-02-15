@@ -11,11 +11,58 @@ This project asks to collect data either through API calls or webscraping, put t
 
 Karen Lin and Derrick Lewis collaborated on this project to collect data regarding Vegan vs. Steak Restaurants from 10 cities in the United States. The goal was to look for comparisons between these nearly opposite foods. We will look for restaturant density, price disparity and local sentiment through ratings. 
 
+### Criteria
+With some early tests directly on the Yelp website, we found more distinct results from a category search rather than searching for term across the entire data set. This returns restaurants with specific tags for that category.
+
+### Area
+To create a uniform comparison we decided to look at an exact 40 km radius starting from each urban center. We will pair this with population data from Freemaptools.com. Which creates population estimates of a specific radius from a starting point.
+
 To begin we will import data from the Yelp API. 
 
 ### The Function to pull from the API
 We first built a request function. The restrictions on the Yelp API will limit our results to just 50 businesses. As most urban areas have more restaurants available we will need to create a loop to make multiple requests each time at a new starting point in the list. 
 
+[https://github.com/lewi0332/flatiron_mod_1_project/wiki/API-Request-Function](Yelp API Function)
 
 
-![Plot of total number of restaurants](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/%20total_price.png?raw=true)Welcome to the 
+
+
+# Exploratory Data Analysis
+
+Here we explore various views of our Yelp_Api data in order to discover insights about our two food types in each region.
+
+We started with a look at the total counts of each type of restaurant across our 11 cities. 
+
+xxxx insert 11 cities map xxxx
+
+![Plot of total number of restaurants](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/%20total_price.png?raw=true)
+
+We were initially surprised not only with the amount of Vegan restaurants in our sample set, but that the Vegan labeled restaurants actually slightly outnumbered the more traditional steakhouses. 
+
+### By city
+
+Next we looked at the totals by each city. We expected to see more steak restaurants in the midwest. This presented some expected results with more progressive cities such as Portland and Los Angeles showing significantly larger results in Vegan labeled restaurants. 
+
+![counts of restaurant type by city](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/tot_count.png?raw=true)
+
+### By City, but normalized
+
+Our plot showed expected variance in the counts based on the size of our cities. We decided to look at these counts as the pertain to the population. This created a surprising view, with cities like Tulsa creating a significant change in their available Vegan restaurants
+
+![Restaurant counts by city per capita](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/city_capita.png?raw=true)
+
+## But How do these businesses compare? 
+
+Next we looked for some comparison of how these businesses exist. Yelp provides us with a price category for each entry. We started with a comparison of the normal distribution of price between the two types of restaurants.
+
+![normal distribution curve for each restaurant type](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/%20total_price.png?raw=true)
+
+We were slightly unsurprised to see the restaurants in the Vegan category trend toward a lower price. We also noticed the wider distribution of steak restaurants, though this is doesn't yet provide insight. 
+
+Next we compared the normal distributions of ratings for two types of restaurants. Both types of restaurants rated high, but with some surprise, Vegan restaurants outperform the average rating of steakhouses. 
+
+![Normal distribution of ratings for each category](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/total_ratings.png?raw=true)
+
+Considering Vegan restaurants trend cheaper, this was an interesting result.
+
+
