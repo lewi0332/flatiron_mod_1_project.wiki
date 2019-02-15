@@ -1,11 +1,5 @@
 ### The Function to pull from the API
 
-`url = "https://api.yelp.com/v3/businesses/search"
-headers = {
-        "Authorization'": "Bearer {}".format(api_key),
-    }
-
-
 `def yelp_pull(cat, lat, lon):
     '''explain this:
     INPUTS: 
@@ -22,6 +16,4 @@ headers = {
                      'latitude':lat,
                      'longitude':lon,
                      'radius':40000
-                      }      
-    response = requests.get(url, headers=headers, params=url_params)
-    results = response.json()['total']`
+                      }`
