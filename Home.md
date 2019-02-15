@@ -64,6 +64,12 @@ Next we compared the normal distributions of ratings for two types of restaurant
 
 Considering Vegan restaurants trend cheaper, this was an interesting result.
 
+### With a KDE Distribution
+This helps us see the counts and spread of our distribution. 
+![Total price kde](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/total_price_kde.png?raw=true)
+
+![rating kde](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/total_rating_kde.png?raw=true)
+
 ## These results were interesting and we decided to explore a few of the same plots for individual cities. 
 
 [NORMAL DISTRIBUTIONS BY CITY](https://github.com/lewi0332/flatiron_mod_1_project/wiki/Normal-Distributions-by-City)
