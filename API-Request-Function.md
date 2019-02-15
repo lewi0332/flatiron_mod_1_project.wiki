@@ -1,6 +1,6 @@
 ### The Function to pull from the API
 
-`url = 'https://api.yelp.com/v3/businesses/search'
+`url = "https://api.yelp.com/v3/businesses/search"
 headers = {
         'Authorization': 'Bearer {}'.format(api_key),
     }
