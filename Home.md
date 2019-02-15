@@ -50,7 +50,7 @@ Our plot showed expected variance in the counts based on the size of our cities.
 
 ![Restaurant counts by city per capita](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/city_capita.png?raw=true)
 
-## But How do these businesses compare? 
+# But How do these businesses compare? 
 
 Next we looked for some comparison of how these businesses exist. Yelp provides us with a price category for each entry. We started with a comparison of the normal distribution of price between the two types of restaurants.
 
