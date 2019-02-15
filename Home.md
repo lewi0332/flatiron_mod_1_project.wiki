@@ -65,3 +65,10 @@ Next we compared the normal distributions of ratings for two types of restaurant
 
 Considering Vegan restaurants trend cheaper, this was an interesting result.
 
+## These results were interesting and we decided to explore a few of the same plots for individual cities. 
+
+[We have created several here.](https://github.com/lewi0332/flatiron_mod_1_project/wiki/Normal-Distributions-by-City)
+
+### Results
+
+This project allowed us to practice and learn several skills in data analysis. Pulling and cleaning the data was certainly a challenge. We had some indication of the questions we wanted to ask before preparing the data. While this may have restricted our later exploration, we certainly still allowed the data to show us it's story rather than directly answer our hypothesis. Proving that quick exploration is very valuable before continuing analysis or building more complicated tools. 
