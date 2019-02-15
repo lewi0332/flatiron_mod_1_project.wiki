@@ -21,7 +21,7 @@ To create a uniform comparison we decided to look at an exact 40 km radius start
 
 To begin we will import data from the Yelp API. 
 
-### The Function to pull from the API
+# The Function to pull from the API
 We first built a request function. The restrictions on the Yelp API will limit our results to just 50 businesses. As most urban areas have more restaurants available we will need to create a loop to make multiple requests each time at a new starting point in the list. 
 
 
