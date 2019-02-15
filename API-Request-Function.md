@@ -2,7 +2,7 @@
 
 `url = "https://api.yelp.com/v3/businesses/search"
 headers = {
-        'Authorization': 'Bearer {}'.format(api_key),
+        "Authorization'": "Bearer {}".format(api_key),
     }
 
 
