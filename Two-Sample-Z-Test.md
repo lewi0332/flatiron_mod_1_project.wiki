@@ -11,6 +11,8 @@ def twoSampZ(X1, X2, mudiff, sd1, sd2, n1, n2):
     return round(z, 3), round(pval, 3)
 ```
 
+However we could also use a similar method from the Stats library. 
+
 We added a quick 'for' loop to quickly determine the score for each rating estimates. 
 
 ```
