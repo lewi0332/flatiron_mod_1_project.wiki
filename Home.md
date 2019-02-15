@@ -17,6 +17,8 @@ With some early tests directly on the Yelp website, we found more distinct resul
 ### Area
 To create a uniform comparison we decided to look at an exact 40 km radius starting from each urban center. We will pair this with population data from Freemaptools.com. Which creates population estimates of a specific radius from a starting point.
 
+![Map showing the 11 cities used in this exploratory analysis](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/Screen%20Shot%202019-02-15%20at%2010.02.53%20AM.png?raw=true)
+
 To begin we will import data from the Yelp API. 
 
 ### The Function to pull from the API
@@ -32,8 +34,6 @@ We first built a request function. The restrictions on the Yelp API will limit o
 Here we explore various views of our Yelp_Api data in order to discover insights about our two food types in each region.
 
 We started with a look at the total counts of each type of restaurant across our 11 cities. 
-
-xxxx insert 11 cities map xxxx
 
 ![Plot of total number of restaurants](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/tot_count.png?raw=true)
 
