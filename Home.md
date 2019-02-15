@@ -43,7 +43,7 @@ We were initially surprised not only with the amount of Vegan restaurants in our
 
 Next we looked at the totals by each city. We expected to see more steak restaurants in the midwest. This presented some expected results with more progressive cities such as Portland and Los Angeles showing significantly larger results in Vegan labeled restaurants. 
 
-
+![plot of total counts of each category representing each 11 cities](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/city_counts.png?raw=true)
 
 ### By City, but normalized
 
