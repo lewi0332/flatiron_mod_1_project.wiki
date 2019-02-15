@@ -35,7 +35,7 @@ We started with a look at the total counts of each type of restaurant across our
 
 xxxx insert 11 cities map xxxx
 
-![Plot of total number of restaurants](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/%20total_price.png?raw=true)
+![Plot of total number of restaurants](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/tot_count.png?raw=true)
 
 We were initially surprised not only with the amount of Vegan restaurants in our sample set, but that the Vegan labeled restaurants actually slightly outnumbered the more traditional steakhouses. 
 
@@ -43,7 +43,7 @@ We were initially surprised not only with the amount of Vegan restaurants in our
 
 Next we looked at the totals by each city. We expected to see more steak restaurants in the midwest. This presented some expected results with more progressive cities such as Portland and Los Angeles showing significantly larger results in Vegan labeled restaurants. 
 
-![counts of restaurant type by city](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/tot_count.png?raw=true)
+
 
 ### By City, but normalized
 
@@ -64,5 +64,4 @@ Next we compared the normal distributions of ratings for two types of restaurant
 ![Normal distribution of ratings for each category](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/total_ratings.png?raw=true)
 
 Considering Vegan restaurants trend cheaper, this was an interesting result.
-
 
