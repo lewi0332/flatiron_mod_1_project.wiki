@@ -81,27 +81,27 @@ We tested our two sample means with a Z-test score to gauge our confidence in ea
 
 ### The Z score for the two sample means of the entire population is 14.795, with a P Value of 0.0.
 
-* The Z score for portland is 8.418, with a P Value of 0.0.
+*The Z score for portland is  6.491  and the Z Score is  0.0
 
-* The Z score for los angeles is 12.115, with a P Value of 0.0.
+*The Z score for los angeles is  7.581  and the Z Score is  0.0
 
-* The Z score for new york is 3.962, with a P Value of 0.0.
+*The Z score for new york is  4.047  and the Z Score is  0.0
 
-* The Z score for boston is 3.982, with a P Value of 0.0.
+*The Z score for boston is  4.454  and the Z Score is  0.0
 
-* The Z score for chicago is 3.076, with a P Value of 0.002.
+*The Z score for chicago is  3.14  and the Z Score is  0.002
 
-* The Z score for austin is 6.302, with a P Value of 0.0.
+*The Z score for austin is  4.298  and the Z Score is  0.0
 
-* The Z score for miami is 5.221, with a P Value of 0.0
+*The Z score for miami is  5.478  and the Z Score is  0.0
 
-* The Z score for tulsa is 6.493, with a P Value of 0.0.
+*The Z score for tulsa is  6.943  and the Z Score is  0.0
 
-* The Z score for minneapolis is 3.122, with a P Value of 0.002.
+*The Z score for minneapolis is  3.144  and the Z Score is  0.002
 
-* The Z score for san diego is 5.097, with a P Value of 0.0.
+*The Z score for san diego is  4.57  and the Z Score is  0.0
 
-* The Z score for san Francisco is 3.007, with a P Value of 0.003.
+*The Z score for san francisco is  2.819  and the Z Score is  0.005
 
 # Results
 
