@@ -9,13 +9,13 @@
 
 The requirements of this project are to collect data either through API calls or webscraping, put them in tabular format, and create visualizations and exploratory analysis to tell a story of these data.
 
-Karen Lin and Derrick Lewis collaborated on this project to collect data regarding Vegan vs. Steak Restaurants from 10 cities in the United States. The goal was to look for comparisons between these nearly opposite foods. We will look for restaturant density, price disparity and local sentiment through ratings. 
+Karen Lin and Derrick Lewis collaborated on this project to collect data regarding Vegan vs. Steak Restaurants from 11 cities in the United States. The goal was to look for comparisons between these nearly opposite foods. We will look for restaturant density, price disparity and local sentiment through ratings. 
 
 ### Criteria
-With some early tests directly on the Yelp website, we found more distinct results from a category search rather than searching for term across the entire data set. This returns restaurants with specific tags for that category.
+With some early tests directly on the Yelp website, we found more distinct results from a category label search rather than searching for term across the entire restaurant listing. This returns restaurants with specific tags for that category often intentionally placed by the restaurant owner.
 
-### Area
-To create a uniform comparison we decided to look at an exact 40 km radius starting from each urban center. We will pair this with population data from Freemaptools.com. Which creates population estimates of a specific radius from a starting point.
+### Search Area
+To create a uniform comparison we decided to look at an exact 40 km radius starting from each urban center. We will pair this with population data from Freemaptools.com. Freemaptools.com creates a population estimate of a specific radius from a starting point.
 
 ![Map showing the 11 cities used in this exploratory analysis](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/Screen%20Shot%202019-02-15%20at%2010.02.53%20AM.png?raw=true)
 
