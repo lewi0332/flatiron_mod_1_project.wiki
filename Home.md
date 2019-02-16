@@ -36,33 +36,33 @@ We started with a look at the total counts of each type of restaurant across our
 
 ![Plot of total number of restaurants](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/tot_count.png?raw=true)
 
-We were initially surprised not only with the amount of Vegan restaurants in our sample set, but that the Vegan labeled restaurants actually slightly outnumbered the more traditional steakhouses. 
+We were initially surprised not only with the amount of vegan restaurants in our sample set, but that the vegan labeled restaurants slightly outnumbered the more traditional steakhouses. 
 
-### By city
+### By City
 
-Next we looked at the totals by each city. We expected to see more steak restaurants in the midwest. This presented some expected results with more progressive cities such as Portland and Los Angeles showing significantly larger results in Vegan labeled restaurants. 
+Next we looked at the totals by each city. We expected to see more steak restaurants in the Midwest region. This presented expected results with more cities such as Portland and Los Angeles showing significantly larger counts in vegan labeled restaurants. 
 
 ![plot of total counts of each category representing each 11 cities](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/city_counts.png?raw=true)
 
-### By City, but normalized
+### By City Normalized
 
-Our plot showed expected variance in the counts based on the size of our cities. We decided to look at these counts as the pertain to the population. This created a surprising view, with cities like Austin creating a significant change in their available Vegan restaurants
+Our plot showed expected variance in the counts based on the size of our cities. We decided to look at these counts as the pertain to the population. This created a surprising view, with cities like Austin creating a significant change in their available vegan restaurants
 
 ![Restaurant counts by city per capita](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/city_capita.png?raw=true)
 
-# But How do these businesses compare? 
+# How do these businesses compare? 
 
-Next we looked for some comparison of how these businesses exist. Yelp provides us with a price category for each entry. We started with a comparison of the normal distribution of price between the two types of restaurants.
+Next we explored some comparisons of these distinct businesses. Yelp provides us with a price category for each entry. We started with a comparison of the normal distribution of price between the two types of restaurants.
 
 ![normal distribution curve for each restaurant type](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/%20total_price.png?raw=true)
 
 We were slightly unsurprised to see the restaurants in the Vegan category trend toward a lower price. We also noticed the wider distribution of steak restaurants, though this is doesn't yet provide insight. 
 
-Next we compared the normal distributions of ratings for two types of restaurants. Both types of restaurants rated high, but with some surprise, Vegan restaurants outperform the average rating of steakhouses. 
+Next we compared the normal distributions of ratings for two types of restaurants. Both types of restaurants rated high, but with some surprise, vegan restaurants outperform the average rating of steakhouses. 
 
 ![Normal distribution of ratings for each category](https://github.com/lewi0332/flatiron_mod_1_project/blob/master/plots/total_ratings.png?raw=true)
 
-Considering Vegan restaurants trend cheaper, this was an interesting result.
+Considering vegan restaurants trend cheaper, it was interesting to see greater likelihood for a higher rating.
 
 ### With a KDE Distribution
 This helps us see the counts and spread of our distribution. 
@@ -78,29 +78,29 @@ This helps us see the counts and spread of our distribution.
 
 We tested our two sample means with a Z-test score to gauge our confidence in each sample against the populations
 
-### The Z score for the means of the entire population is (14.795, 0.0)
+### The Z score for the two sample means of the entire population is 14.795, with a P Value of 0.0.
 
-* The Z score for portland is  (8.418, 0.0)
+* The Z score for portland is 8.418, with a P Value of 0.0.
 
-* The Z score for los angeles is  (12.115, 0.0)
+* The Z score for los angeles is 12.115, with a P Value of 0.0.
 
-* The Z score for new york is  (3.962, 0.0)
+* The Z score for new york is 3.962, with a P Value of 0.0.
 
-* The Z score for boston is  (3.982, 0.0)
+* The Z score for boston is 3.982, with a P Value of 0.0.
 
-* The Z score for chicago is  (3.076, 0.002)
+* The Z score for chicago is 3.076, with a P Value of 0.002.
 
-* The Z score for austin is  (6.302, 0.0)
+* The Z score for austin is 6.302, with a P Value of 0.0.
 
-* The Z score for miami is  (5.221, 0.0)
+* The Z score for miami is 5.221, with a P Value of 0.0
 
-* The Z score for tulsa is  (6.493, 0.0)
+* The Z score for tulsa is 6.493, with a P Value of 0.0.
 
-* The Z score for minneapolis is  (3.122, 0.002)
+* The Z score for minneapolis is 3.122, with a P Value of 0.002.
 
-* The Z score for san diego is  (5.097, 0.0)
+* The Z score for san diego is 5.097, with a P Value of 0.0.
 
-* The Z score for san francisco is  (3.007, 0.003)
+* The Z score for san Francisco is 3.007, with a P Value of 0.003.
 
 # Results
 
